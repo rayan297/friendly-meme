@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pandas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="topbar" id="topbar">
+    <a class="logo" href="#top"><span class="logo-ico">🐼</span><span data-i18n="brand"></span></a>
+    <nav class="nav">
+      <a href="#about" data-i18n="nav_about"></a>
+      <a href="#diet" data-i18n="nav_diet"></a>
+      <a href="#life" data-i18n="nav_life"></a>
+      <a href="#facts" data-i18n="nav_facts"></a>
+      <a href="#protect" data-i18n="nav_protect"></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="ru">РУ</button>
+      <button type="button" data-lang="zh">中文</button>
+      <button type="button" data-lang="haw">ʻŌlelo</button>
+    </div>
+  </header>
+
+  <main id="content">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="sun"></div>
+      <div class="bamboo bamboo-left" aria-hidden="true">
+        <i class="stalk" style="--h:78%;--d:.1s"></i>
+        <i class="stalk" style="--h:62%;--d:.3s"></i>
+        <i class="stalk" style="--h:90%;--d:.5s"></i>
+        <i class="stalk" style="--h:55%;--d:.7s"></i>
+      </div>
+      <div class="bamboo bamboo-right" aria-hidden="true">
+        <i class="stalk" style="--h:60%;--d:.2s"></i>
+        <i class="stalk" style="--h:88%;--d:.4s"></i>
+        <i class="stalk" style="--h:70%;--d:.6s"></i>
+        <i class="stalk" style="--h:52%;--d:.8s"></i>
+      </div>
+      <div id="leaves" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-text">
+          <h1 data-i18n="hero_title"></h1>
+          <p data-i18n="hero_sub"></p>
+          <a class="btn" href="#about" data-i18n="hero_btn"></a>
+        </div>
+
+        <div class="panda-wrap">
+          <svg id="panda" viewBox="0 0 300 340" role="img" aria-label="Panda">
+            <ellipse class="shadow" cx="150" cy="330" rx="95" ry="9" fill="rgba(0,0,0,.2)"/>
+            <g class="body">
+              <!-- legs -->
+              <ellipse cx="88" cy="300" rx="34" ry="28" fill="#232323"/>
+              <ellipse cx="212" cy="300" rx="34" ry="28" fill="#232323"/>
+              <!-- torso -->
+              <ellipse cx="150" cy="245" rx="92" ry="84" fill="#fff" stroke="#ececec" stroke-width="2"/>
+              <!-- bamboo in hand -->
+              <g class="held">
+                <rect x="206" y="170" width="15" height="130" rx="6" fill="#58bd69" transform="rotate(8 213 235)"/>
+                <rect x="204" y="215" width="19" height="5" rx="2" fill="#2d7a42" transform="rotate(8 213 235)"/>
+                <rect x="204" y="255" width="19" height="5" rx="2" fill="#2d7a42" transform="rotate(8 213 235)"/>
+                <path d="M222 172 q22 -14 34 -2 q-18 10 -34 2z" fill="#7fdc8e"/>
+                <path d="M219 180 q16 -22 30 -18 q-8 18 -30 18z" fill="#4fb35f"/>
+              </g>
+              <!-- arms -->
+              <g class="arm arm-l"><ellipse cx="66" cy="238" rx="25" ry="52" fill="#232323" transform="rotate(20 66 238)"/></g>
+              <g class="arm arm-r"><ellipse cx="236" cy="246" rx="25" ry="46" fill="#232323" transform="rotate(-16 236 246)"/></g>
+            </g>
+
+            <g class="head">
+              <circle cx="76" cy="52" r="27" fill="#232323"/>
+              <circle cx="224" cy="52" r="27" fill="#232323"/>
+              <circle cx="150" cy="118" r="82" fill="#fff" stroke="#ececec" stroke-width="2"/>
+              <ellipse cx="112" cy="116" rx="21" ry="28" fill="#232323" transform="rotate(22 112 116)"/>
+              <ellipse cx="188" cy="116" rx="21" ry="28" fill="#232323" transform="rotate(-22 188 116)"/>
+              <g class="eye">
+                <circle cx="112" cy="114" r="9" fill="#fff"/>
+                <circle class="pupil" cx="112" cy="114" r="5" fill="#0d0d0d"/>
+              </g>
+              <g class="eye">
+                <circle cx="188" cy="114" r="9" fill="#fff"/>
+                <circle class="pupil" cx="188" cy="114" r="5" fill="#0d0d0d"/>
+              </g>
+              <circle cx="94" cy="152" r="10" fill="#ff9db5" opacity=".45"/>
+              <circle cx="206" cy="152" r="10" fill="#ff9db5" opacity=".45"/>
+              <ellipse cx="150" cy="148" rx="12" ry="8" fill="#111"/>
+              <g class="mouth">
+                <path d="M150 156 L150 164 M150 164 Q138 176 126 166 M150 164 Q162 176 174 166"
+                      stroke="#111" stroke-width="3" fill="none" stroke-linecap="round"/>
+              </g>
+            </g>
+          </svg>
+          <p class="hint" data-i18n="hero_hint"></p>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">⌄</div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <h2 class="reveal" data-i18n="about_title"></h2>
+      <div class="two-col">
+        <div class="reveal" style="--d:.1s">
+          <p data-i18n="about_p1"></p>
+          <p data-i18n="about_p2"></p>
+        </div>
+        <ul class="chips reveal" style="--d:.25s">
+          <li><span class="ico">🏔️</span><span data-i18n="chip1"></span></li>
+          <li><span class="ico">⚖️</span><span data-i18n="chip2"></span></li>
+          <li><span class="ico">⏳</span><span data-i18n="chip3"></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- DIET -->
+    <section class="section alt" id="diet">
+      <div class="inner">
+        <h2 class="reveal" data-i18n="diet_title"></h2>
+        <p class="lead reveal" style="--d:.1s" data-i18n="diet_p"></p>
+
+        <div class="stats">
+          <div class="stat reveal" style="--d:.1s"><div class="num"><span class="count" data-to="99">0</span><span>%</span></div><p data-i18n="stat1"></p></div>
+          <div class="stat reveal" style="--d:.2s"><div class="num"><span class="count" data-to="14">0</span></div><p data-i18n="stat2"></p></div>
+          <div class="stat reveal" style="--d:.3s"><div class="num"><span class="count" data-to="38">0</span></div><p data-i18n="stat3"></p></div>
+          <div class="stat reveal" style="--d:.4s"><div class="num"><span class="count" data-to="1900">0</span><span>+</span></div><p data-i18n="stat4"></p></div>
+        </div>
+
+        <div class="feed reveal">
+          <h3 data-i18n="feed_title"></h3>
+          <div class="feed-stage">
+            <div class="feed-panda" id="feedPanda">🐼<span class="zzz">z Z z</span></div>
+          </div>
+          <div class="meter"><div class="meter-fill" id="meterFill"></div></div>
+          <p class="feed-count" id="feedCount"></p>
+          <p class="feed-hint" id="feedHint" data-i18n="feed_hint"></p>
+          <div class="feed-btns">
+            <button type="button" class="bamboo-btn" data-kg="1"><span>🎍</span><b>+1</b></button>
+            <button type="button" class="bamboo-btn" data-kg="2"><span>🎋</span><b>+2</b></button>
+            <button type="button" class="bamboo-btn" data-kg="3"><span>🌿</span><b>+3</b></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIFE -->
+    <section class="section" id="life">
+      <h2 class="reveal" data-i18n="life_title"></h2>
+      <p class="lead reveal" style="--d:.1s" data-i18n="life_p"></p>
+      <div class="daybar reveal" style="--d:.2s">
+        <div class="seg eat" style="--w:55%"><span data-i18n="life_eat"></span></div>
+        <div class="seg sleep" style="--w:35%"><span data-i18n="life_sleep"></span></div>
+        <div class="seg play" style="--w:10%"><span>🤸</span></div>
+      </div>
+      <p class="legend reveal" style="--d:.3s"><span class="dot eat"></span><span data-i18n="life_eat"></span> · <span class="dot sleep"></span><span data-i18n="life_sleep"></span> · <span class="dot play"></span><span data-i18n="life_play"></span></p>
+    </section>
+
+    <!-- FACTS -->
+    <section class="section alt" id="facts">
+      <div class="inner">
+        <h2 class="reveal" data-i18n="facts_title"></h2>
+        <p class="lead reveal" data-i18n="facts_hint"></p>
+        <div class="cards">
+          <div class="flip reveal" style="--d:.1s" role="button" tabindex="0">
+            <div class="flip-inner">
+              <div class="face front"><span class="big">🍼</span><h3 data-i18n="f1_t"></h3></div>
+              <div class="face back"><p data-i18n="f1_b"></p></div>
+            </div>
+          </div>
+          <div class="flip reveal" style="--d:.25s" role="button" tabindex="0">
+            <div class="flip-inner">
+              <div class="face front"><span class="big">🖐️</span><h3 data-i18n="f2_t"></h3></div>
+              <div class="face back"><p data-i18n="f2_b"></p></div>
+            </div>
+          </div>
+          <div class="flip reveal" style="--d:.4s" role="button" tabindex="0">
+            <div class="flip-inner">
+              <div class="face front"><span class="big">❄️</span><h3 data-i18n="f3_t"></h3></div>
+              <div class="face back"><p data-i18n="f3_b"></p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROTECT -->
+    <section class="section" id="protect">
+      <div class="protect reveal">
+        <div class="pulse">💚</div>
+        <h2 data-i18n="protect_title"></h2>
+        <p class="lead" data-i18n="protect_p"></p>
+        <ul class="checks">
+          <li data-i18n="li1"></li>
+          <li data-i18n="li2"></li>
+          <li data-i18n="li3"></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p data-i18n="footer"></p></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
